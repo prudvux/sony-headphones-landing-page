@@ -1,0 +1,1 @@
+Smoothly transition from the assembled product to the exploded view, slow motion Professional internal tech showcase, Apple style animation, high quality professional 3D explosion Slow with professional disassembly of the parts before showing exploded view
